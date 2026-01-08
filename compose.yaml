@@ -1,0 +1,10 @@
+version: '3.10'
+services:
+  git-hub-tool:
+    build: .
+    container_name: git-hub-tool
+    env_file:
+      - .env
+    ports:
+      - "8000:8000"
+    
